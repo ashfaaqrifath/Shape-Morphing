@@ -393,7 +393,7 @@
             setupParticleSystem(); updateProgress(25);
 
             window.addEventListener('resize', onWindowResize);
-            window.addEventListener('click', onCanvasClick);
+            
             document.getElementById('shape-btn').addEventListener('click', triggerMorph);
             document.querySelectorAll('.color-option').forEach(option => {
                 option.addEventListener('click', (e) => {
@@ -695,10 +695,7 @@
              }
         }
 
-        function onCanvasClick(event) {
-            if (event.target.closest('#controls')) { return; }
-            triggerMorph();
-        }
+        
 
         function onWindowResize() {
             camera.aspect = window.innerWidth / window.innerHeight;
